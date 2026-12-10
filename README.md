@@ -169,6 +169,10 @@ If the hash doesn't match, don't run the file. Download it again from this repos
 
 When the tool starts, it asks GitHub for this repository's newest release (4 seconds at most). If a newer version is out, the **Check for updates** button turns green: one click shows what's new, downloads the new exe from this repository's releases, checks it against the SHA-256 GitHub reports for it and installs it (the old exe is kept until the next start). With no internet, it just skips the check.
 
+## Privacy
+
+From v1.5.0, the tool counts itself once a day so NDGFX knows how many people use it. It sends a random number made on your PC, the tool version and your graphics brand (NVIDIA, AMD or Intel). Nothing else: no name, no email, no files, no game list. To turn it off, create an empty file `NDGFX\no-count.txt` in your Larp folder.
+
 ## About me
 
 Hi, I'm **Nader**, also known as **NDGFX**. I make fixes, tweaks and guides for games and share them with the community. This tool started from tuning larp on my own PC, fixing its crashes and stutter one by one, and I turned it into something that works on everyone's hardware.
