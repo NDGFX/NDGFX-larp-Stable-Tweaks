@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "updated": "2026-12-10",
+  "about": "Best-tested LarpCity settings per graphics card, read by NDGFX Stable Tweaks (Tune > Community best settings). Results come from benchmarks shared in the NDGFX Discord (Tune > Benchmark > Copy for Discord). Curated by NDGFX.",
+  "cards": [
+    {
+      "match": "RTX\\s*4090",
+      "name": "NVIDIA GeForce RTX 4090 (24 GB)",
+      "tier": "extreme",
+      "frame_rate": "40",
+      "settings": {
+        "upscaler": "dlss",
+        "upscaler_mode": "quality",
+        "upscaler_sharpening": "0.3",
+        "frame_generation": "2x",
+        "frame_generator": "dlss",
+        "reflex": "boost",
+        "motion_blur": "off",
+        "reflection_quality": "ultra",
+        "volumetrics_quality": "ultra",
+        "water_quality": "ultra",
+        "texture_streaming_quality": "ultra",
+        "texture_distance_all": "1.5",
+        "texture_upgrades_a_frame": "20",
+        "people_texture_limit": "ultra",
+        "vehicle_texture_limit": "ultra",
+        "weapon_texture_limit": "ultra"
+      },
+      "result": { "avg_fps": 37.6, "cap": 40, "worst_5s": 19.4, "vram_peak_gb": 11.7, "minutes": 50 },
+      "tested_by": "NDGFX",
+      "larp": "v1.3.0",
+      "date": "2026-12-10",
+      "notes": "Ryzen 7, 64 GB, 2560x1440 output. No shader stutter in the session; the 40 cap held most of the time."
+    }
+  ]
+}
