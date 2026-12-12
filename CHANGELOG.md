@@ -1,5 +1,71 @@
 # Changelog
 
+## v1.5.0: the big one — from tuner to launcher (2026-12-12)
+
+NDGFX Stable Tweaks is now a game launcher: a new window with your game library, a real installer, LarpCity and VODKA install, update, tune and PLAY, Driver HQ, live news, Moments and 12 languages.
+
+### ✨ A whole new look
+- **New window, built from scratch.** Dark neon "Vice City" design, with a sidebar for Home, Tune, Mods, Moments, Crash Doctor and Driver HQ.
+- **Your game library.** Every game on your PC is found automatically, with cover art, details and its own colour theme. Choose **List, Grid or Big covers**, or set **your own cover**.
+- **Add any game by hand.** The **+** tile adds a game the scan missed.
+- **Live gaming news on Home.** A slideshow of the latest stories from top gaming sites, with their pictures, refreshed every 3 hours. Click a story to read it inside the tool.
+- **PLAY right from the tool.** After **Apply**, a "Tuned for your PC" card offers **PLAY NOW** for LarpCity or VODKA.
+- **12 languages.** English, العربية, 简体中文, Español, हिन्दी, Português (Brasil), Русский, Français, Deutsch, 日本語, Türkçe and 한국어. The tool starts in your Windows language, the menu sits at the bottom of the sidebar, and Arabic shows right-to-left.
+
+### 🖥️ A real installer
+- **Proper setup wizard:** Welcome → License → Folders & Options → Install → Finish.
+- **Installs into `C:\Program Files\NDGFX Stable Tweaks`** with desktop and Start menu shortcuts. Windows asks for permission once, and the tool itself always runs as you.
+- **Pick your game folder and game exe** with the neon **Select** buttons.
+- **Install LarpCity and/or VODKA for you** during setup, if you don't have them yet.
+- **Uninstall like any program:** Windows Settings → Apps. It asks whether to put LarpCity's own settings back first.
+- **"Run without installing"** is still there if you prefer the old way.
+
+### 🍸 VODKA support (NVIDIA RTX)
+- **Auto-detected**, with its own Tune page next to LarpCity and a port switch.
+- **One-click install and update** from VODKA's official GitHub. The green **Game update** box flashes when a new VODKA is out, even if you updated VODKA from its own launcher.
+- **PLAY VODKA from NDGFX**, no VODKA launcher needed.
+- **Runtimes card:** Agility SDK, DLSS, Streamline, FSR, XeSS, SDL3 and MFG-Unlocker, each checked by SHA-256, with Install missing / Repair in one click.
+- **Controls card:** keyboard and mouse bindings plus DualSense adaptive triggers, haptics and light bar.
+- **Copy your story saves** between LarpCity and VODKA. Your saves are backed up first.
+- **One-click VODKA mods:** ultrawide, no top gradient, upscaler runtimes, NeuralScreen and your own mod files.
+
+### 🎮 LarpCity
+- **Build manager:** every LarpCity release and pre-release, newest first, with Install / Update / Reinstall and **release notes for the build you pick**.
+- **The right build for your card:** NVIDIA, AMD or the new **Intel Arc** build. A wrong build gets a warning and a one-click fix.
+- **Native ultrawide (LarpCity v1.3.0+):** 5120×1440, 3440×1440 and 3840×1200 in Resolution. **Auto** picks your ultrawide screen. If you choose native ultrawide, the tool offers to remove VI-Ultrawide, because the two conflict.
+- **PLAY button** on the Tune page.
+
+### ⚡ Performance
+- **RIG SYNC:** one click to sync your PC's settings with the game.
+- **OVERDRIVE:** reads your PC, adds +10% NVIDIA power limit within your card's own maximum, and sets aggressive CPU boost. Fully reversible, with no overclocking. It stays off on laptops.
+- **Game Boost+:** Ultimate Performance power plan, every core awake, high priority.
+- **Frame generation picker** with an **A/B test**, **Smart Upscaler**, **Laptop Mode**, pipeline cache on your fastest drive, shader **warm-up**, **VRAM Guard** and a **session benchmark** you can copy to Discord.
+- **Community best settings** per graphics card.
+
+### 🧩 Mods
+- **LarpCity and VODKA side by side**, all one-click.
+- **NoTopGradient by NDGFX:** removes the dark top-of-screen gradient, with F11 to toggle in game.
+- **OptiScaler + DLSS** for any game, **ultrawide**, **NeuralScreen** and Nexus Mods trending (with your own key).
+- Every mod is downloaded from **its own author** when you ask for it. None are bundled.
+
+### 🚗 Driver HQ
+- **NVIDIA, AMD and Intel Arc tabs**, each in its brand colours.
+- **Installed vs newest driver** at a glance, with **one-click download and install** straight from NVIDIA, AMD or Intel. Each download is checked for the maker's signature first.
+
+### 📸 Moments
+- **Share your best screenshots** with the community, like the best ones, and sort by **Newest** or **Most liked**.
+- **Every picture is approved by NDGFX** before anyone sees it.
+- **Report** hides a picture for you right away. After three reports it's hidden for everyone until NDGFX checks it.
+
+### 🛠️ Fixes and under the hood
+- Fixed: LarpCity v1.3.1's **Intel Arc** zip was taken as the NVIDIA build.
+- Fixed: the **VODKA update** notice didn't show after VODKA updated itself.
+- Fixed: VODKA **"Install missing"** runtimes stopped with exit code 1.
+- Fixed: empty build lists on some PCs, and the release notes panel scrolls on its own.
+- **Antivirus-friendlier:** no packed data, no logon tasks and no hidden admin windows. The tool runs as small, readable parts, and its helper scripts ship as plain files.
+- The **3-step start check** on every launch also finds newly installed games.
+- New **Support NDGFX ☕** button. The tool is free and always will be.
+
 ## v1.4.0: Potato profiles, built-in updater, white-screen fix, tidy folder (2026-12-09)
 
 - **New: Potato profile** for 4 GB cards, integrated graphics and weak PCs: 720p (the game's smallest size) with DLSS/FSR ultra performance, textures 2 levels down, a 2000 MB texture budget, the shortest object and grass distance, no high-detail cars, and about 25 more quality settings (shadows, lighting, water, reflections, hair, decals, tessellation) at their lowest. Windows boost and closing heavy programs are always on with it.
