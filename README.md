@@ -5,7 +5,7 @@ Install, update, tune, mod and play **LarpCity** and **VODKA** from one app, wit
 
 > Made by **NDGFX** · Free forever · Unofficial community tool · Not affiliated with LarpCity/larp, VODKA or the game's publisher
 >
-> **Latest: v1.5.0 — the big one** 🌴 new launcher window, real installer, VODKA support, native ultrawide, Driver HQ, Moments, 12 languages
+> **Latest: v3.6** 👂 Sound Sight: footsteps, gunfire and explosions as lights around your screen, for deaf and hard of hearing gamers (Creator and Pro)
 
 [![Download](https://img.shields.io/github/v/release/NDGFX/NDGFX-larp-Stable-Tweaks?label=Download&color=FF4FA3)](../../releases/latest)
 [![Discord](https://img.shields.io/badge/Discord-Join%20NDGFX-5865F2?logo=discord&logoColor=white)](https://discord.gg/MVJbwtEc9W)
@@ -80,7 +80,7 @@ If it doesn't match, don't run it. Download it again from this page.
 
 ## Privacy
 
-- **Usage count:** once a day the tool counts itself so NDGFX knows how many people use it. It sends a random number made on your PC, the tool version and your graphics brand (NVIDIA, AMD or Intel). It sends no name, email, files or game list. To turn it off, create an empty file `NDGFX\no-count.txt` in your Larp folder.
+- **Usage count and "online now":** once a day, and every few minutes while it is open, the launcher tells our counter it is running, so everyone can see how many people are online. It sends a random number made on your PC, the tool version and your graphics brand (NVIDIA, AMD or Intel). It sends no name, email, files or game list. From v3.6 every launcher is counted: the old `no-count.txt` switch no longer turns it off.
 - **Moments:** sent only when you click *Share a moment*: the picture you pick, your nickname and caption.
 - **Nexus Mods:** only with your own key, and only when you click.
 
