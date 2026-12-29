@@ -1,6 +1,6 @@
 Copyright (c) 2026 NDGFX (Nader). All rights reserved.
 
-NDGFX Stable Tweaks for larp ("the Software") is the work of NDGFX.
+NDGFX Stable Tweaks ("the Software") is the work of NDGFX.
 
 You may download the Software and run it on your own computers for personal use.
 
@@ -10,10 +10,10 @@ Without written permission from NDGFX you may not:
   - sell it or include it in a paid product;
   - remove or change the NDGFX credit.
 
-To share the Software, share the link to its official repository.
+To share the Software, share the link to its official website: https://ndgfx.com
 
 The Software is provided "as is", without warranty of any kind. NDGFX is not liable for any
 damage or data loss from its use. It backs up the files it changes; keep your own backups too.
 
-larp, VIctory and the game belong to their respective owners. The Software contains none of
-their code or files and is not affiliated with or endorsed by them.
+Games, ports and mods belong to their respective owners and keep their own licenses. The NDGFX port is
+licensed separately (GPL-3.0-or-later). The Software is not affiliated with or endorsed by any game's publisher.

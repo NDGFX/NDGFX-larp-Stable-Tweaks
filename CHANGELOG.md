@@ -1,164 +1,412 @@
 # Changelog
 
-## v1.5.0: the big one — from tuner to launcher (2026-12-12)
+🌐 See the newest version on **[ndgfx.com](https://ndgfx.com)**
 
-NDGFX Stable Tweaks is now a game launcher: a new window with your game library, a real installer, LarpCity and VODKA install, update, tune and PLAY, Driver HQ, live news, Moments and 12 languages.
+## NDGFX Stable Tweaks 3.6: Sound Sight (2026-12-23)
 
-### ✨ A whole new look
-- **New window, built from scratch.** Dark neon "Vice City" design, with a sidebar for Home, Tune, Mods, Moments, Crash Doctor and Driver HQ.
-- **Your game library.** Every game on your PC is found automatically, with cover art, details and its own colour theme. Choose **List, Grid or Big covers**, or set **your own cover**.
-- **Add any game by hand.** The **+** tile adds a game the scan missed.
-- **Live gaming news on Home.** A slideshow of the latest stories from top gaming sites, with their pictures, refreshed every 3 hours. Click a story to read it inside the tool.
-- **PLAY right from the tool.** After **Apply**, a "Tuned for your PC" card offers **PLAY NOW** for LarpCity or VODKA.
-- **12 languages.** English, العربية, 简体中文, Español, हिन्दी, Português (Brasil), Русский, Français, Deutsch, 日本語, Türkçe and 한국어. The tool starts in your Windows language, the menu sits at the bottom of the sidebar, and Arabic shows right-to-left.
+### 👂 New: Sound Sight
+**See the sound. Know the direction.** For deaf and hard of hearing gamers.
+- Lights around your screen show footsteps, gunfire and explosions, and where they come from
+- Works in any game, full screen too
+- Pick your light shape and colors
+- Shows about how many meters away a sound is (a guess, not exact)
+- It only listens. Nothing is recorded
 
-### 🖥️ A real installer
-- **Proper setup wizard:** Welcome → License → Folders & Options → Install → Finish.
-- **Installs into `C:\Program Files\NDGFX Stable Tweaks`** with desktop and Start menu shortcuts. Windows asks for permission once, and the tool itself always runs as you.
-- **Pick your game folder and game exe** with the neon **Select** buttons.
-- **Install LarpCity and/or VODKA for you** during setup, if you don't have them yet.
-- **Uninstall like any program:** Windows Settings → Apps. It asks whether to put LarpCity's own settings back first.
-- **"Run without installing"** is still there if you prefer the old way.
+Sound Sight is part of **Creator** and **Pro**. Your games, ports and mods stay free.
 
-### 🍸 VODKA support (NVIDIA RTX)
-- **Auto-detected**, with its own Tune page next to LarpCity and a port switch.
-- **One-click install and update** from VODKA's official GitHub. The green **Game update** box flashes when a new VODKA is out, even if you updated VODKA from its own launcher.
-- **PLAY VODKA from NDGFX**, no VODKA launcher needed.
-- **Runtimes card:** Agility SDK, DLSS, Streamline, FSR, XeSS, SDL3 and MFG-Unlocker, each checked by SHA-256, with Install missing / Repair in one click.
-- **Controls card:** keyboard and mouse bindings plus DualSense adaptive triggers, haptics and light bar.
-- **Copy your story saves** between LarpCity and VODKA. Your saves are backed up first.
-- **One-click VODKA mods:** ultrawide, no top gradient, upscaler runtimes, NeuralScreen and your own mod files.
+### ✨ Also new
+- **One-click mods for our NDGFX port:** add and remove them from the Mods page
+- **Change frame generation while you play** in our NDGFX port, no restart
+- **PC Ray Tracing Max** in our NDGFX port: the highest settings we could make, very heavy even on top graphics cards
+- **"Online now" counter:** see how many people are using the launcher right now
 
-### 🎮 LarpCity
-- **Build manager:** every LarpCity release and pre-release, newest first, with Install / Update / Reinstall and **release notes for the build you pick**.
-- **The right build for your card:** NVIDIA, AMD or the new **Intel Arc** build. A wrong build gets a warning and a one-click fix.
-- **Native ultrawide (LarpCity v1.3.0+):** 5120×1440, 3440×1440 and 3840×1200 in Resolution. **Auto** picks your ultrawide screen. If you choose native ultrawide, the tool offers to remove VI-Ultrawide, because the two conflict.
-- **PLAY button** on the Tune page.
+### 🐛 Fixed
+- Neural Rendering in our port could say it was on and do nothing
+- Plans now shows the answer after you press Use Key
+- The button on your own plan no longer opens the checkout again
+- Daily goals like "Look at the Moments page" now count
 
-### ⚡ Performance
-- **RIG SYNC:** one click to sync your PC's settings with the game.
-- **OVERDRIVE:** reads your PC, adds +10% NVIDIA power limit within your card's own maximum, and sets aggressive CPU boost. Fully reversible, with no overclocking. It stays off on laptops.
-- **Game Boost+:** Ultimate Performance power plan, every core awake, high priority.
-- **Frame generation picker** with an **A/B test**, **Smart Upscaler**, **Laptop Mode**, pipeline cache on your fastest drive, shader **warm-up**, **VRAM Guard** and a **session benchmark** you can copy to Discord.
-- **Community best settings** per graphics card.
+### 🔒 Privacy
+To show the online number, every open launcher now tells our counter it is open every few minutes. It uses a random number made on your PC: no name, no email, no files, no game list. The old `no-count.txt` switch no longer turns this off.
 
-### 🧩 Mods
-- **LarpCity and VODKA side by side**, all one-click.
-- **NoTopGradient by NDGFX:** removes the dark top-of-screen gradient, with F11 to toggle in game.
-- **OptiScaler + DLSS** for any game, **ultrawide**, **NeuralScreen** and Nexus Mods trending (with your own key).
-- Every mod is downloaded from **its own author** when you ask for it. None are bundled.
+### Updating
+On 3.0.2 or newer, the launcher offers this update by itself. On 3.0.0 or 3.0.1, download it once from https://ndgfx.com.
 
-### 🚗 Driver HQ
-- **NVIDIA, AMD and Intel Arc tabs**, each in its brand colours.
-- **Installed vs newest driver** at a glance, with **one-click download and install** straight from NVIDIA, AMD or Intel. Each download is checked for the maker's signature first.
+## NDGFX Stable Tweaks 3.5 (2026-12-22)
 
-### 📸 Moments
-- **Share your best screenshots** with the community, like the best ones, and sort by **Newest** or **Most liked**.
-- **Every picture is approved by NDGFX** before anyone sees it.
-- **Report** hides a picture for you right away. After three reports it's hidden for everyone until NDGFX checks it.
+### ✨ New
 
-### 🛠️ Fixes and under the hood
-- Fixed: LarpCity v1.3.1's **Intel Arc** zip was taken as the NVIDIA build.
-- Fixed: the **VODKA update** notice didn't show after VODKA updated itself.
-- Fixed: VODKA **"Install missing"** runtimes stopped with exit code 1.
-- Fixed: empty build lists on some PCs, and the release notes panel scrolls on its own.
-- **Antivirus-friendlier:** no packed data, no logon tasks and no hidden admin windows. The tool runs as small, readable parts, and its helper scripts ship as plain files.
-- The **3-step start check** on every launch also finds newly installed games.
-- New **Support NDGFX ☕** button. The tool is free and always will be.
+- **Five presets:** Old PC, Max FPS, Performance, Balanced and Quality
+- **Pick your picture size**, with a 120 FPS option
+- **New look** for the in-game menus
+- **New moving picture** on Home
 
-## v1.4.0: Potato profiles, built-in updater, white-screen fix, tidy folder (2026-12-09)
+### 🐛 Fixed
+- The launcher now rests while you play, so your graphics card can focus on the game.
 
-- **New: Potato profile** for 4 GB cards, integrated graphics and weak PCs: 720p (the game's smallest size) with DLSS/FSR ultra performance, textures 2 levels down, a 2000 MB texture budget, the shortest object and grass distance, no high-detail cars, and about 25 more quality settings (shadows, lighting, water, reflections, hair, decals, tessellation) at their lowest. Windows boost and closing heavy programs are always on with it.
-- **New: Super Potato**: Potato plus the blurriest textures larp allows and more small objects hidden, for PCs that still struggle (1500 MB texture budget).
-- **Smart profile picks Potato** for cards under about 5.5 GB or PCs under 12 GB RAM.
-- **Cards that can't run larp are told up front:** Intel UHD / Iris Xe, NVIDIA MX / GT and older AMD integrated graphics have no ray tracing (exit 78), so not even Potato helps there. Intel Arc and AMD Radeon 680M / 780M / 890M can run it.
-- **New: built-in updater.** A **Check for updates** button turns green when a new version is out, shows what's new, then downloads it from this repository's releases, checks it against `SHA256SUMS.txt`, installs it and restarts the tool. If anything fails, nothing is changed.
-- **New: every new version cleans up after the old one.** The first time a new version starts, it applies your last choices again with its own settings (saved in `NDGFX\NDGFX-state.ini`), so no old settings stay behind. A backup is made first, so Undo works. It never runs while the game is open.
-- **Tidy Larp folder:** everything the tool keeps is now in one `NDGFX` folder (the start script, your backups, downloaded mods, and a `README.txt` that explains them). The Larp folder only gets the tool and the **NDGFX Play** shortcut. Old `NDGFX-backup` and `NDGFX-mods` folders are moved in by themselves.
-- **Fixed: white phone screen / white or missing graphics on 8 GB NVIDIA cards.** The NVIDIA shader heap at 2048 MB is too big for an 8 GB card, so the driver can't build some of the game's effects (the phone's background blur turns into white blocks). larp's own value for 8 GB cards is 1024 MB. The tool now warns when an 8 GB card has it at 2048, and **Crash Doctor** sets 1024 in one click. It also warns when the last session's log shows effects the driver couldn't build. Thanks to the player who tested this.
-- **Crash Doctor: new crash it knows.** "Texture memory full" (the game's crash report says `TileHeap` full, then `0x80000003`): the texture budget is too small, and the fix raises it by 1000 MB. Its video-memory fix now never goes below 1500 MB.
-- **Fixed: switching profiles left the old profile's settings behind.** After Potato or Extreme, another profile kept some of their settings, which made trees and textures flicker. Applying any profile now puts those settings back to the game's own values.
-- **Fixed: duplicate settings lines.** LarpCity renamed some settings (for example `people_texture_limit`, `texture_distance_all`). The tool now writes the new names and removes the old duplicates. larp reads only the first line, so some of the tool's settings never took effect before.
-- **Coming from v1.3.1:** download v1.4.0 from GitHub once. From then on, updates come through the button.
+### Updating
+On 3.0.2 or newer, the launcher offers this update by itself. On 3.0.0 or 3.0.1, download it once from https://ndgfx.com.
 
-## v1.3.1: Ultrawide, resolution choice, frame generation fix (2026-12-09)
+## NDGFX Stable Tweaks 3.0.4 (2026-12-20)
 
-- **New: one-click ultrawide** (21:9, 32:9 and wider screens). The **Ultrawide** button downloads **VI-Ultrawide** and **VI-DLL-Loader** by **outcome** from the author's GitHub, checks they're genuine, and sets them up the way NDGFX tested on LarpCity v1.3.0 (RTX 4090, 5120x1440): OptiScaler stays `bin\dxgi.dll`, the loader is `bin\winmm.dll`, the mod `bin\DLL_Loader\dlls\VI-Ultrawide.dll`. larp's resolution goes to default, because a larp size plus the mod's size crash the game at once (`0x80000003`). A copy stays on your PC (`NDGFX-mods\`) for reinstalls without a download. If the download fails: Retry, or pick the files you already have. The same button removes it; Undo too. Console: `-Ultrawide install` / `-Ultrawide remove`. Credit: VI-Ultrawide and VI-DLL-Loader by outcome (github.com/outcome).
-- **Fixed:** the tool and the Crash Doctor now read a `dxgi.dll`'s real name, so they never mistake VI-Ultrawide for OptiScaler, and never offer to turn off the wrong file.
-- **Fixed:** with the ultrawide mod installed, Apply keeps larp's resolution on default, and the resolution box shows "Auto (ultrawide mod)".
-- **Crash Doctor:** catches the ultrawide + larp-resolution crash (`0x80000003`) and fixes it, and asks (default No) before turning the ultrawide mod off after a crash.
-- **Ultrawide screens without the mod** get a short note explaining the stretched 16:9 picture.
-- **New: choose your resolution.** A box next to the frame-rate cap: **Auto** (the profile picks, like before) or one of the game's own sizes: 3840x2160 (4K), 2560x1440, 1920x1080, 1664x936, 1280x720. These five are all the game has: larp's own code shows any other size (8K included) leads to the `+0x247af2d` crash, so the tool doesn't offer them. Console: `-Resolution 2560x1440`.
-- **Fixed:** on RTX 50 cards, v1.3.0 turned on 3x/4x frame generation by itself. With the smart 30 cap on a 120 Hz+ screen that meant **4x on top of 30 real fps**, which felt laggy. Frame generation is now **2x for everyone** again.
-- **New checkbox (RTX 50 only, off by default):** "frame gen 3x/4x". It only works with a 40 cap and a 120 Hz+ screen, where 3x/4x still feels good.
-- **If you had this problem:** open the tool and click **Apply** again (or set Frame generation to 2x in F10).
+Every port's settings, straight from the port.
 
-## v1.3.0: New window, Arabic, smoothness, Extreme profile, made for LarpCity v1.3.0 (2026-12-08)
+### ✨ New
+- **Up to 120 FPS.** The Tune page now offers each port's real choices:
+  - Frame-rate cap 20, 30, 40, 60 and **120** where the port allows it
+  - Caps in steps of 5 (20 to 60) on AMD
+  - Draw distance from 20%, crowd and traffic from 0% to 150%
+- **Settings follow the ports by themselves.** When a port adds a new choice, NDGFX reads it from that port's own GitHub for the version you have installed, and shows it on the Tune page. No NDGFX update needed. You only see what your version supports.
+- Caps now follow what your game build offers.
+- **The update box flashes red** in the sidebar when a new NDGFX version is waiting, in case you missed the pop-up. Click it to update.
 
-The version number now matches LarpCity v1.3.0. There is no v1.2.0 release: everything planned for it is in here.
+### 🐛 Fixed
+- **GPU load on Home now matches Task Manager.** It read too high before (the NVIDIA driver counts any busy moment), and AMD and Intel cards showed no GPU numbers at all: now they get GPU load and video memory too.
+- The Credits / Players / Showtime chips covered the minimize button.
 
+### Updating
+On 3.0.2 or newer, the launcher offers this update by itself. On 3.0.0 or 3.0.1, download it once from https://ndgfx.com.
 
-- **A real window:** the black console questions are replaced by a window. It shows your PC, a profile list (with the suggested one first), the frame-rate cap, checkboxes for the Windows boost, closing programs and cleaning temp files, **Apply** and **Undo** buttons, and a live log.
-- **Arabic language (العربية):** one button switches the whole window to Arabic, right-to-left. The detailed log stays in English so support can read it.
-- **Update check:** the tool asks GitHub for its newest release (4 seconds at most) and shows a link when there's a newer version. Nothing is sent except that request.
-- **SHA-256 checksums:** every release now lists the checksums of the zip and the `.exe`, so you can check your download is the real one.
-- **Picture extras** (checkboxes, work with any profile):
-  - **Motion blur off** (ticked by default): a clearer picture.
-  - **Ray tracing at minimum:** more fps. The game can't run with ray tracing fully off, so everything that uses it goes to its lowest: shadows of distant lights and moving objects off, ray-tracing structures and reflections low.
-  - **Extra sharpening:** DLSS/FSR sharpening 0.3.
-- **Real program:** `NDGFX-Stable-Tweaks.exe` with the neon NDGFX icon and version info (Properties → Details). The gear-icon `.bat` files are gone; Undo is a button in the window.
-- **Shortcuts with the NDGFX icon:** "NDGFX Play" and "NDGFX Stable Tweaks" in the Larp folder, plus an optional "NDGFX Play" on the desktop.
-- **Neon look:** an 80s Miami-night theme (pink, cyan and purple) with a neon edition of the NDGFX logo.
-- **LarpCity v1.3.0:** the window says "made for LarpCity v1.3.0". The **Low** profile's object distance goes from 0.5 to 0.75, because LarpCity v1.3.0 makes that setting actually take effect (before, the game reset it).
-- **Console mode** is still there: run `NDGFX-Stable-Tweaks.exe -Console`, or it opens by itself when the window can't.
-- `pc-report.txt` now includes your larp version.
-- **Smoothness** (larp is held back by the processor, so this is about steady frame times):
-  - **Smart frame cap** (the new default): 30 for most PCs, 40 for High/Ultra on a 100 Hz+ screen, with a reminder to keep G-Sync/FreeSync on.
-  - **Core pinning** (checkbox, off by default): keeps larp on the V-Cache cores of two-CCD Ryzen X3D chips or on the performance cores of Intel 12th gen and newer. The tool reads the core layout from Windows, and only offers it on those processors.
-  - **Bigger NVIDIA shader cache** (checkbox): raises the driver's shader cache to 16 GB if it's smaller, never lower. May show the admin prompt. Undo restores it.
-  - **New checks in the log:** memory running at its basic speed (XMP/EXPO off), larp on a hard drive, Memory Integrity (explained, never turned off), and overlays, recorders or browsers with graphics acceleration running beside the game.
-  - **NDGFX Play checks before every start:** overlays and browsers, a new graphics driver (the shader cache is rebuilt, so expect a few stuttery sessions), and last session's heat.
-  - **Extreme profile** for 24 GB+ cards (RTX 4090 / 5090, RX 7900 XTX) with 16+ threads and 32 GB+ RAM: DLSS/FSR quality even at 4K, sharper textures further out, ultra texture limits for people, cars and weapons, ultra reflections, water and fog, and Reflex boost. Object distance and car count stay at console level, because those load the processor, which sets larp's fps limit.
-  - **Multi frame generation on RTX 50:** 3x or 4x, as many as the screen can show (40 cap × 4 = 160 on a 165 Hz screen). Other cards keep 2x.
-  - **Preload game files** (checkbox, 64 GB+ RAM): NDGFX Play reads the game's biggest files into the Windows memory cache at the lowest priority, so new areas stream from memory. It always leaves 16 GB free.
-  - No pagefile warning on PCs with 64 GB+ RAM.
-  - **Crash Doctor:** one button reads larp's own logs (`play.log`, `crashes.log`), explains the crash in plain words, and fixes what it can after one Yes. It sets the NVIDIA shader heap (larp's own `nv-profile`, 1024 MB on 8 GB cards and 2048 MB on bigger ones; the cause of most "GPU device removed" `0x887A0005` crashes) and turns on hardware-accelerated GPU scheduling, with one admin prompt for both, eases video memory after a device-removed crash or the 30-second freeze, swaps a 60 cap for the smart cap, and resets the resolution after the `+0x247af2d` crash. OptiScaler is asked about separately and never turned off without a Yes. Files are backed up first, so Undo works. It also explains what it can't fix: a wrong LarpCity build, a card without ray tracing (exit 78), an AMD driver crash, or an overclocking tool.
-  - **NDGFX Play runs the Crash Doctor by itself** when the game crashes, and warns before launch when the last start says the shader heap wasn't set. The window also checks the shader heap with larp itself when it opens and warns if it isn't set.
-  - **Heat watch:** a small hidden script runs beside the game. It reads processor speed and NVIDIA temperature every 30 seconds, and the next start tells you if the PC slowed down from heat. Nothing is changed or sent.
+## NDGFX Stable Tweaks 3.0.3 (2026-12-20)
 
+Pro tools show everything they find.
 
-## v1.1.0: Windows boost + LarpCity v1.2.5 compatibility (2026-12-07)
+### 🐛 Fixed
+- **Pro tool buttons looked like they did nothing.** A tool's message (like "Start your game first", "Done" or "Undone") only showed while it was running. Now every message stays on screen.
+- **The results were hidden.** Each tool now shows its full list under its card:
+  - **Setup check:** every check, with a **Fix** button on each problem it can fix
+  - **Startup doctor:** every program that starts with Windows, with **Switch off** on each one
+  - **Stutter hunter:** what caused each stutter and what to do
+  - **Auto-tune:** before / after, and which settings it kept or put back
+  - **Lag doctor:** your router, Cloudflare and Google side by side, plus advice
+  - **Bottleneck balancer:** the steps to take
+- Startup doctor now loads its list right after you get a plan, with no restart.
 
-**New: Windows boost** (optional, on by default, everything undoable):
-- Windows Game Mode on
-- **High performance** power plan (laptops without it get told where to set Best performance)
-- Xbox Game Bar background recording off. It records constantly and costs frames.
-- `larp.exe` pinned to the **high-performance graphics card**, which fixes laptops running the game on built-in graphics
-- The game runs at **above-normal priority**, so background programs give way to it
-- **Free memory the honest way:** it lists programs using memory beside the game (browsers, Discord, Wallpaper Engine, OBS and more) and offers to close them normally. Nothing is force-killed.
-- Optional cleanup of temporary files older than 2 days. This frees disk space for larp's shader cache.
-- Checks you get told about: hardware-accelerated GPU scheduling, a pagefile that's too small, low free disk space
+### Updating
+On 3.0.2 the launcher offers this update by itself within a minute. On 3.0.0 or 3.0.1, download it once from https://ndgfx.com.
 
-What it deliberately does **not** do: memory "cleaners" that force programs out of memory (they cause stutter) or deleting shader caches (they cause recompile stutter).
+## NDGFX Stable Tweaks 3.0.2 (2026-12-20)
 
-**LarpCity v1.2.5 compatibility:**
-- **Renamed setting:** this larp release renamed the object distance setting (`lod_scale` → `object_detail_distance`). The tool now writes whichever name your build uses, so it keeps working on both old and new builds.
-- **Texture memory caps now follow LarpCity's own VRAM table:** High 3000 MB (12 GB cards on Series X), Medium 2500 MB (8–10 GB), Low 1500 MB (6 GB).
-- **Low profile** now uses DLSS/FSR **performance**, as LarpCity recommends for 6 GB cards.
-- **Clearer GTX warning:** new builds stop with exit code 78 on cards without ray tracing.
-- Credits and links updated for LarpCity (github.com/larpcity/larp).
-- **Shows your larp version** at the top of the window (read from `BUILD.txt`), so support screenshots show which build you're on.
+Updates reach you again.
 
-## v1.0.0: First release (2026-12-07)
+### 🐛 Fixed
+- **The 3.0 launcher never looked for updates**, so players on 3.0.0 and 3.0.1 were never told a new version was out. Now NDGFX looks right away, every minute, and when you bring it to the front.
+- The sidebar box now says **UPDATE TO V…** when a new version is out. Click it to update.
 
-The first public release of **NDGFX Stable Tweaks for larp**.
+### ✨ Changed
+- The update pop-up now has the same look as the new launcher.
 
-- **Auto-tuning:** it detects your graphics card, video memory, processor, RAM and screen, and suggests an Ultra, High, Medium or Low profile. You can accept it or pick another one.
-- **Frame-rate cap:** choose 30, 40 or 60. Frame generation 2x shows double that.
-- **Crash fixes:** a safe output resolution for your larp build (custom sizes crashed older builds at `+0x247af2d`), and texture memory limits so cards don't run out of video memory.
-- **Stutter fixes:** textures lowered to fit video memory, an 8 ms shader-compile budget, and smoother frame pacing with a locked cap plus frame generation.
-- **Visual fix:** blocky square shadows, using larp's own NVIDIA workaround of low ray-traced and soft shadows.
-- **Borderless window**, so you don't need Alt+Enter.
-- **`NDGFX-Play.cmd`:** starts the right console mode for your profile.
-- **Safe:** it backs up every file before changing it, writes a `pc-report.txt`, and comes with a one-click undo.
-- **Single file:** everything is inside `NDGFX-Stable-Tweaks.bat`, so there's nothing else to copy.
+### ⚠️ On 3.0.0 or 3.0.1? Download this one by hand, once
+Those versions can't see updates, so get 3.0.2 from https://ndgfx.com and install it over your current one (your settings stay). After that, every update reaches you by itself.
+
+Also in here: the 3.0.1 fix (OptiScaler and Neural Rendering unlocked for every player).
+
+## NDGFX Stable Tweaks 3.0.1 (2026-12-20)
+
+A quick fix on top of 3.0.0.
+
+### 🐛 Fixed
+- **OptiScaler and Neural Rendering (DLSS 5) were locked on every game** for players who don't have a port. The game's details (game file, graphics API, anti-cheat) stayed empty too. Now every game is read and the buttons work.
+
+Neural Rendering still needs an NVIDIA RTX card and a recent driver. OptiScaler works on any card.
+
+### Get it
+- Already have NDGFX? Your launcher offers the update.
+- New here? Download from https://ndgfx.com
+
+Full 3.0 notes: v3.0.0 on this page. Website: https://ndgfx.com
+
+## NDGFX Stable Tweaks 3.0.0 (2026-12-19)
+
+The biggest NDGFX update ever: a brand-new launcher, more ports, the Clipper, Pro tools for any game and much more. Everything since v2.1.2 is below.
+
+Your settings, ports and saves are kept. Your launcher offers the update by itself, or get it from ndgfx.com.
+
+### ✨ New launcher
+- A completely new look, faster and cleaner, with a smooth page change and a theme for every game
+- **12 languages** on every page (right-to-left for Arabic)
+- **Home** shows the game you play most, with its picture, your PC live (frames, temperatures, graphics memory) and an NDGFX LIVE news ticker
+- **My Games** lists every installed port and every game from Steam, Epic, GOG, Ubisoft, EA, Battle.net and the Xbox app, with store filters and covers
+- New window: drag it anywhere, resize it, cleaner pop-ups everywhere
+- Smaller updates: when only the app changes, you download about 90 MB instead of the full installer
+- Discord status: your friends see which port you're playing (switch in Settings)
+
+### 🎮 Ports (6 now, one click each)
+- **More ports supported**
+- **You never leave NDGFX:** it finds your GTA VI folder by itself and gives it to every port, and sets up what a port needs (its own private PowerShell 7, the Visual C++ runtime)
+- Install a port into **any folder you pick**; updates go into that same folder
+- "Update to vX" only shows when a newer version is really out. Otherwise "Check for updates" just tells you you're up to date
+- Every build of every port is listed with its date, size and notes, so you can go back to an older one
+- Settings editor for more ports, so you never edit files by hand
+- **Story saves:** copy your story between any two of the 6 ports in any direction, with a backup made first. A new port offers your newest story once
+- **Tune page** has a side for every port, plus NDGFX boosts that work on all ports
+
+### 🎬 Clipper (turn your gameplay into ready-to-post clips)
+- **AI Auto-pick:** finds the best moments in your recordings (explosions, gunfights, chases, emotional scenes) using picture and sound, on your graphics card
+- **Shapes:** wide 16:9, tall 9:16, square 1:1, portrait 4:5
+- **Follow the character:** tall clips keep the person or car in frame. "Whole picture" mode never cuts anything off
+- **Streamer layout:** facecam on top and game below (or the other way round). NDGFX finds your facecam itself
+- **Captions** from your voice, on your graphics card, in many languages: Classic, Pop and Boxed styles, word highlight colour, position and size, with a live preview
+- **Super smooth:** AI turns 30 FPS into smooth 60 FPS
+- Made for where you post: YouTube, Shorts and TikTok, Instagram Reels, Discord (10 MB) and Nitro (50 MB), from 480p up to 4K
+- **Titles, descriptions and tags** written for each clip, with a Copy button for each
+- Built-in player: watch every moment and clip before you make it, in full screen too
+- Works with mp4, mkv and webm. The NDGFX mark can be switched off, in 4 sizes
+
+### ⚡ Make any game run better
+- **Overdrive now works for any game:** higher priority, V-Cache cores on Ryzen X3D, background programs moved off your game's cores, big game files preloaded on 64 GB PCs
+- **Setup Check (free):** finds setup mistakes that cost FPS, like the monitor below its refresh rate, the cable in the motherboard, XMP/EXPO off, the GPU on fewer PCIe lanes, Power saver plan, mouse acceleration, or games on a hard drive. Most have a one-click fix, and Undo puts everything back
+- **PC tools:** shader cache cleaner (suggested after a driver update), games put on your strong graphics card on laptops and dual-GPU PCs, graphics card heat watch
+
+### 🛠️ Pro tools (for any game)
+- **Auto-Tune with proof:** tests each boost on and off in your real game and keeps only what really helps
+- **Stutter Hunter:** finds which program causes your stutters (OneDrive, Windows Search, browsers...)
+- **Bottleneck Balancer:** finds whether your processor or graphics card holds you back and sets a steady frame pace
+- **Smart frame cap:** NVIDIA cap just under your refresh rate for smoother frames, cooler and quieter
+- **Lag Doctor:** tells you whether lag comes from your Wi-Fi, your internet line or the game server
+- **Startup Doctor:** switches off programs that slow your PC at start, and flags suspicious startup entries
+- **VRAM Guard:** tells you when your graphics memory runs full, and which texture setting to use
+
+### 🏆 Community and levels
+- **Moments:** share your best screenshots, like and react, moment of the week
+- **SHOWTIME:** couch mode, controller only, starts your games full screen and comes back after
+- **Levels, daily missions and badges** for any game you play. Every new level gives you a free clip credit
+- **Crash Doctor** now covers every port and every game in your library: it reads why it crashed and tells you how to fix it
+- **Mods:** one "GTA VI" folder with every mod once. Install puts it on every port you have. New: **VISE** and **VI Emotes** (129 emotes)
+- **Drivers page** redesigned: pick NVIDIA, AMD or Intel and the app takes that brand's colours
+
+### 💳 Plans (optional)
+- **Everything for your games, ports and mods stays free.** Creator and Pro are only for people who make lots of clips and want the Pro tools
+- Free: 30 credits a month. Creator and Pro add more credits, longer clips, no mark and Super smooth. Credit packs never run out
+- Buy, see your plan and **cancel inside the app**. A cancel or refund shows up right away
+
+### 🐛 Fixes
+- The players-online chip and Moments stopped working for many players (server limit). Fixed, and the launcher asks much less often
+- Levels didn't go up and goals repeated: play time now counts for every game, with new missions every day
+- Mods page showed empty buttons when no port was installed
+- Every tooltip showed as an empty white bar
+- Clips: "Find the best moments" stayed grey for .mkv videos; "Whole picture" clips always failed; a clip could hang when Windows didn't answer; the NDGFX mark was missing from the preview
+- Port updates sometimes went into a second copy in AppData instead of your folder; Uninstall now also removes folders NDGFX made where you picked
+- Big game-file preload never ran (a memory check always failed). The preload now really works
+- Lag Doctor couldn't find the router on some PCs
+- The Drivers page backdrop shook on NVIDIA and AMD
+- Clip thumbnails load much faster; Auto-pick is up to 2x faster
+- Ports now get their DirectX 12, FidelityFX and SDL3 runtimes
+- Lower CPU use while the launcher sits in the background
+- New Discord invite: discord.gg/A6HbAW7r2c
+
+**SHA-256** of `NDGFX-Stable-Tweaks-Setup.exe`: `b377e401a33f67349a747b7d15103242818d5678e53c945dd8f526f848f54f24`
+
+## NDGFX Stable Tweaks 2.1.2: updates reach you within a minute (2026-12-16)
+
+Small update on top of 2.1.1.
+
+**What's new**
+- Faster update notices: the launcher now looks for a new version every minute (before: every 2 hours), and also when you open it or bring it to the front. When a new version is out, the update pop-up shows up right away. It still waits while a full-screen game is in front.
+- The check uses GitHub's public releases page, so it does not use up GitHub's request limit.
+- Everything else is the same as 2.1.1.
+
+**How to update**
+Update from inside the app (a pop-up appears), or download **NDGFX-Stable-Tweaks-Setup.exe** below and run it over your current version. Your settings and saves are kept. The Setup is not code-signed yet, so Windows may say "unknown publisher": More info, then Run anyway. Note: players on 2.1.0 / 2.1.1 still check every 2 hours until they install this one.
+
+**Checksum**
+NDGFX-Stable-Tweaks-Setup.exe SHA-256: c6d72a1f20c7455286ef4b535a8ea3ee770381621ad0e8a30d3c1950d366c958 (also in SHA256SUMS.txt).
+
+## NDGFX Stable Tweaks 2.1.1: live Community card (2026-12-16)
+
+Small update on top of 2.1.0.
+
+**What's new**
+- The Community card (today / this week / in all) now refreshes by itself every 30 seconds, together with the live "players active" number, so the two always match.
+- Everything else is the same as 2.1.0.
+
+**How to update**
+Update from inside the app (a pop-up appears), or download **NDGFX-Stable-Tweaks-Setup.exe** below and run it over your current version. Your settings and saves are kept. The Setup is not code-signed yet, so Windows may say "unknown publisher": More info, then Run anyway.
+
+**Checksum**
+NDGFX-Stable-Tweaks-Setup.exe SHA-256: ee934de6e95e193ce150bac8cc9ae76fbf33f9223cfa988c6a307963ab8a6c35 (also in SHA256SUMS.txt).
+
+## v2.1.0 · SHOWTIME, Themes & Auto-Update (2026-12-16)
+
+- SHOWTIME: a full-screen console mode you can drive with a controller from the couch
+- Launcher themes: Vice City, Black & Gold, Red & Blue, Stealth
+- Updates now pop up by themselves, with one-click install
+- Smoother launcher: full-screen lag fixed, much lower CPU use
+- Live player count on every page
+- New Saves page, new GTA VI map, new Home look
+
+### SHOWTIME (new)
+- Full-screen console view for Xbox and PlayStation controllers (no mouse pointer, no trips to the desktop)
+- Open it with the Xbox / PS button, F11, the SHOWTIME button in the title bar, or "Start in SHOWTIME" in Settings
+- Rows for your ports, your other games (Steam, Epic, Ubisoft) and More
+- Moments, Tune, Crash Doctor and Settings work right inside SHOWTIME
+- Animated sunset scene with shooting stars, its own sounds, and smooth on every PC
+- Hold the Xbox / PS button in any full-screen game to get "Quit game?" (Yes / No), then you land back in SHOWTIME
+- The controller button that opens Windows Game Bar is switched off once so it does not clash with SHOWTIME (you get a notice; turn it back on any time in Settings). Game Bar itself, Win+G and recording are not touched.
+
+### Launcher themes (new)
+- Four complete looks: Vice City (the classic), Black & Gold, Red & Blue, Stealth
+- Pick one in Settings or in SHOWTIME Settings; it changes the whole launcher
+
+### Updates
+- A new update pop-up appears by itself when a version is out (even when NDGFX is minimized), waits while you are in a full-screen game, and updates in one click
+- A flashing UPDATE button sits in the top bar on every page; the taskbar button flashes too
+- Players on 1.4 / 1.5 / 1.5.1 can now update straight from their old app, no GitHub trip needed
+
+### Performance
+- Fixed: animations got laggy when the launcher was full screen
+- Idle CPU of the launcher cut from about 72% to about 15% of one core
+- New check for PCs where Windows draws apps without the graphics card (a hidden Windows setting), with a one-click fix
+- Light motion mode for weaker PCs
+
+### New look
+- Players: live count of who is playing right now, on every page, with an animated number
+- YOUR RIG: new tiles with your graphics card and processor maker colors
+- Home: slimmer cards so more fits on screen
+- Saves: redesigned page with saves grouped by chapter and progress, a selected-save card, and one-click install per port
+- Map: now the interactive GTA VI map by jeanropke
+
+### Fixes
+- VI:MP: "no Windows download yet" error fixed (VI:MP moved on GitHub)
+- Old install and update buttons removed from the launcher
+- A maximized window no longer goes under the taskbar
+- Many small layout fixes for ultrawide screens
+
+**Download:** NDGFX-Stable-Tweaks-Setup.exe. Install it over your current version; your settings and saves are kept.
+The other files (NDGFX-Stable-Tweaks.exe, the zip and SHA256SUMS.txt) are only for players on old 1.x versions, who update from inside their app.
+
+## NDGFX Stable Tweaks 2.0.1: UNLEASH fix (2026-12-15)
+
+### NDGFX Stable Tweaks 2.0.1
+
+A quick fix for 2.0.0.
+
+### Fixed
+- **UNLEASH (Overdrive) did nothing on some PCs.** On some setups, pressing UNLEASH did nothing and showed no message. It now works on every PC, and if there is nothing to do it tells you why instead of staying silent.
+
+### How to update
+Download **NDGFX-Stable-Tweaks-Setup.exe** from this page and run it. Your settings are kept. (2.0.0 users can also use the update button inside the app.) The Setup is not code-signed yet, so Windows may say "unknown publisher": More info, then Run anyway.
+
+Everything else is the same as 2.0.0.
+
+Made by NDGFX.
+
+## NDGFX Stable Tweaks 2.0: a new app (2026-12-15)
+
+### NDGFX Stable Tweaks 2.0: a brand-new app
+
+One place to install, tune and launch your ports. Rebuilt as a proper installed app, with a real installer, a new look and a lot more inside.
+
+### How to update from v1.5.1
+Download **NDGFX-Stable-Tweaks-Setup.exe** from this page and run it. Your settings are kept. The old built-in update button in v1.5.1 looks for the old file, so it will tell you to download from this page: that is expected. From 2.0 on, the app updates itself from here (checked against GitHub's SHA-256).
+
+### New: the app
+- Real installer (Start menu, optional desktop shortcut, Windows Settings > Apps uninstall, silent install switches). Installs for all users or just you.
+- Neon look, animated logo, smooth scrolling, themed pop-ups, page slide animations and a language picker in Settings.
+- First-start tour for new players (skip any time, replay from Settings), and a "What should we call you?" welcome.
+
+### New: Home
+- PLAY button for the game you played last, with a community moment picture behind it.
+- Your PC level, XP, daily goals, streak, badges and a shareable Player Card (all stored on your PC only).
+- Quick doors to Saves, My Games and Moments.
+- Moment of the week with the top players, and a Port Watch snapshot (top 3 ports).
+- News slider, "What's new for me" (new port builds, a newer graphics driver, new releases of mods you have), and live GPU load, GPU temperature, video memory and RAM (GPU numbers on NVIDIA cards).
+- Ready to Play score, Suggested profile for your PC with ONE-CLICK SETUP, Your PC score (before/after fps), last-test boost, Your PC vs players with your card (off by default, anonymous), your numbers, your rig and a PC check (RAM speed, page file, drive).
+- Community numbers (players active today).
+
+### New: Ports
+- Ports: install, update, switch builds, uninstall (settings and saves are kept). Builds come from their official releases and are checked with SHA-256.
+- Background downloads: new builds download ahead of time, but nothing installs until you press Install.
+- VI:MP multiplayer add-on card.
+- Play time and last played per port.
+
+### New: Tune
+- Profiles for every port, picked for your graphics card. Everything is backed up first, with Undo.
+- Big glowing BACK TO DEFAULT button: restores the settings you had before NDGFX changed anything.
+- Ultrawide resolutions, launch extras, Test my tweaks (before/after benchmark).
+- Frame-rate cap chosen for your card.
+
+### New: pages
+- **My Games**: all your games (Steam, Epic, GOG, Xbox, Ubisoft, EA, Battle.net) with covers and badges; per-game OptiScaler install and Neural Rendering (NVIDIA RTX). Anti-cheat games are locked unless you say you only play offline.
+- **Saves**: ready-made story saves (chapter starts and percent saves) for any port, plus copy saves between your ports with a backup every time.
+- **Mods**: WorldSmith menu, Grand Theft Menu, Modmee Character Editor, Kerosene and Honor Editor, each from its author's own official release, checked with SHA-256 where the author publishes one, authors credited, removable in one click.
+- **Crash Doctor**: reads your game's crash logs, explains the cause and fixes it (backups first, one admin prompt at most). Optional auto-fix for quiet problems, a fix ladder for repeat crashes, Safe Mode, and a copy-ready report with no Windows user name.
+- **Drivers**: finds the newest official NVIDIA / AMD / Intel driver for your card and checks the maker's signature before installing.
+- **Moments**: share screenshots with a caption, likes, emoji reactions and comments, checked by AI before they go live; live updates and a new-moments badge.
+- **Map**: a live community map inside the app.
+- **Port Watch**: how far each port has got, from PortWatch Lab player-test scores.
+- **Overdrive**: optional boosts for gaming (GPU power limit, CPU boost, no core parking, Game Mode, quiet background apps), measure your real fps, connected controllers strip.
+- **Settings**: your name, game folders and install buttons, language, and switches for background downloads, player count, fps compare and Crash Doctor auto-fix.
+
+### Fixes
+- Crash Doctor no longer calls a healthy log a crash (a normal AMD driver line was misread), and the VRAM fix no longer sets a low stream budget that made streaming crash.
+- Overdrive and Crash Doctor admin steps are limited to a fixed list of settings.
+- GitHub rate limit: release lists are cached and the last list is shown offline.
+- The side menu no longer squashes the Overdrive button on small windows; it scrolls instead.
+- Removing OptiScaler no longer leaves empty folders behind.
+- Port Watch now uses the real PortWatch Lab ranking rules (25+ testers, all parts measured).
+- Smooth scrolling hands the wheel to the page when a list cannot move.
+- Readability: hint text is brighter; game covers load in the background without freezing.
+- Moments: names are sent correctly (including accents), sharing waits until you have a name.
+
+### Good to know
+- Some parts are new and have not been tried on every PC (some mod installs, VI:MP, Overdrive, a real crash end to end). If something looks wrong, tell us on Discord and we will fix it fast.
+- Nothing installs or changes without you pressing a button. Your name and game files stay on your PC.
+
+Made by NDGFX.
+
+## NDGFX Stable Tweaks v1.5.1 — Copy saves for everyone (2026-12-12)
+
+### NDGFX Stable Tweaks v1.5.1 — Copy saves for everyone 💾
+
+A quick fix after v1.5.0, the launcher update.
+
+### 🛠️ Fixed
+- **"Copy saves here" now always shows** on the Tune page, for every port. In v1.5.0 they only appeared when both ports were installed and the other port already had a story save, so many players never saw them.
+- **The buttons now tell you what's missing.** Hover or click to see it:
+  - The other port isn't installed yet → install it on the Tune page.
+  - No story save yet → play that port and save your story once, then copy it.
+- When everything is in place, the copy works as before, and **the other port's own saves are backed up first**.
+- All new messages are in **all 12 languages**.
+
+---
+
+### Update
+- **On v1.5.0 or v1.4.0:** open the tool and click **Check for updates**.
+- **New:** download **NDGFX-Stable-Tweaks.exe** below and double-click it. If Windows shows *"Windows protected your PC"*, click **More info → Run anyway**.
+
+Made with ❤️ by **NDGFX** · [Discord](https://discord.gg/MVJbwtEc9W) · [Buy me a coffee](https://buymeacoffee.com/ndgfx)
+
+## v1.5.0: from tuner to launcher (2026-12-12)
+
+- A new launcher window with your game library, covers and one PLAY button
+- A real installer, and uninstall like any program
+- One-click install and update for ports, copy story saves with a backup first
+- Driver HQ, Moments, live gaming news and 12 languages
+- Smart Upscaler, Laptop Mode, shader warm-up, VRAM Guard and a session benchmark
+
+## v1.4.0: Potato profiles and built-in updater (2026-12-09)
+
+- Super Potato profile for PCs that still struggle
+- The tool updates itself
+- Fixed: white phone screen and missing graphics on 8 GB NVIDIA cards
+
+## v1.3.1: ultrawide and resolution choice (2026-12-09)
+
+- One-click ultrawide (21:9, 32:9 and wider)
+- Choose your own resolution
+- Fixed: frame generation
+
+## v1.3.0: new window and Crash Doctor (2026-12-08)
+
+- A new window, Arabic, and smoother frame times
+- Crash Doctor explains a crash in plain words and fixes what it can
+- Extreme profile for 24 GB graphics cards
+
+## v1.1.0: Windows boost (2026-12-07)
+
+- High-performance graphics card, power and temporary-file settings
+
+## v1.0.0: first release (2026-12-07)
+
+- Reads your PC and picks settings that fit, with a backup and Undo
