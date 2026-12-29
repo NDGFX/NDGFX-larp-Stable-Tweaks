@@ -375,7 +375,7 @@ A quick fix after v1.5.0, the launcher update.
 - **On v1.5.0 or v1.4.0:** open the tool and click **Check for updates**.
 - **New:** download **NDGFX-Stable-Tweaks.exe** below and double-click it. If Windows shows *"Windows protected your PC"*, click **More info → Run anyway**.
 
-Made with ❤️ by **NDGFX** · [Discord](https://discord.gg/MVJbwtEc9W) · [Buy me a coffee](https://buymeacoffee.com/ndgfx)
+Made with ❤️ by **NDGFX** · [Discord](https://discord.gg/A6HbAW7r2c) · [Buy me a coffee](https://buymeacoffee.com/ndgfx)
 
 ## v1.5.0: from tuner to launcher (2026-12-12)
 
