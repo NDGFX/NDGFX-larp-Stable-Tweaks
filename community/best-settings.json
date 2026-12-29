@@ -1,7 +1,7 @@
 {
   "version": 1,
   "updated": "2026-12-10",
-  "about": "Best-tested LarpCity settings per graphics card, read by NDGFX Stable Tweaks (Tune > Community best settings). Results come from benchmarks shared in the NDGFX Discord (Tune > Benchmark > Copy for Discord). Curated by NDGFX.",
+  "about": "Best-tested settings per graphics card, read by NDGFX Stable Tweaks (Tune > Community best settings). Results come from benchmarks shared in the NDGFX Discord (Tune > Benchmark > Copy for Discord). Curated by NDGFX.",
   "cards": [
     {
       "match": "RTX\\s*4090",
