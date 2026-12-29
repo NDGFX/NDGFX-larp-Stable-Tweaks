@@ -5,7 +5,7 @@
 ### 🌐 Visit **[ndgfx.com](https://ndgfx.com)**: see it in action and get the launcher
 
 [![Website](https://img.shields.io/badge/Website-ndgfx.com-FF2A36)](https://ndgfx.com)
-[![Discord](https://img.shields.io/badge/Discord-Join%20NDGFX-5865F2?logo=discord&logoColor=white)](https://discord.gg/MVJbwtEc9W)
+[![Discord](https://img.shields.io/badge/Discord-Join%20NDGFX-5865F2?logo=discord&logoColor=white)](https://discord.gg/A6HbAW7r2c)
 [![Buy me a coffee](https://img.shields.io/badge/Support-Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/ndgfx)
 
 > Made by **NDGFX** · Unofficial community tool · Not affiliated with any game's publisher
@@ -59,7 +59,7 @@ If it doesn't match, don't run it. Download it again.
 
 ## Community
 
-Questions, ideas or a problem? Join the **[NDGFX Discord](https://discord.gg/MVJbwtEc9W)**, or start at **[ndgfx.com](https://ndgfx.com)**.
+Questions, ideas or a problem? Join the **[NDGFX Discord](https://discord.gg/A6HbAW7r2c)**, or start at **[ndgfx.com](https://ndgfx.com)**.
 
 ## Credits
 
