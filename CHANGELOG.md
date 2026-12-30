@@ -2,6 +2,48 @@
 
 🌐 See the newest version on **[ndgfx.com](https://ndgfx.com)**
 
+## NDGFX Stable Tweaks 4.0: Winter Update (2026-12-30)
+
+**Winter theme**
+- Snow, lights and frost on every page and in SHOWTIME, and you can play with them
+- Fireworks at New Year. It ends by itself on January 2, 2027
+- Follows Less motion, and rests while a game is running
+
+**NDGFX, our port**
+- NDGFX has its own page. It is free for members of our Discord: one sign-in, one PC per account
+- 8 new mods: Homestead, SuperGTA, Protagonist Swap, Real Florida Overhaul, Valoria Real Vehicles, No Honor, Random Weather, Barber Unlocked
+- Mods now really go into the game and come out again with one click. You can pick an older version and see when an update is there
+- Steering wheels and pedals, with rotation in degrees
+
+**Every game**
+- Crash Doctor looks after every game on the PC
+- In-game overlay: FPS, temperatures, load and memory (Ctrl+F2)
+- Boost, Ping Lab and a benchmark leaderboard
+- Space Saver, Deal Hunter, LootDrop and DropRun
+- Driver Cleaner (beta)
+- Maps for lots of games, without ads
+
+**Play together**
+- Team: one goal for everybody each week, a picture duel, and your rank as a role in our Discord (Bronze to Legend)
+- A gold outfit for very few players: 15 missions in a week plus a full team bar gives a gold star, 8 stars and it is yours for good
+- Levels, daily and weekly missions, badges and a new player card
+
+**Create and share**
+- New Clipper, Go Live and a rebuilt Moments wall
+- NDGFX Chat, joined to #chat in our Discord
+- Your profile with one of seven 3D characters, a picture or your own photo
+
+**Better**
+- Cleaner menu with 8 sections and a search
+- Settings sorted by topic, with Stream mode and Less motion
+- Installing the port again puts back the saves and settings that Uninstall kept
+- 12 languages
+
+### Privacy
+- Team and our port need one sign-in with Discord. Our servers keep your Discord number for that
+- Chat: your player name and what you write also show in #chat in our Discord
+- You do not have to use any of them. The rest of the launcher works without signing in to Discord
+
 ## NDGFX Stable Tweaks 3.6: Sound Sight (2026-12-23)
 
 ### 👂 New: Sound Sight
