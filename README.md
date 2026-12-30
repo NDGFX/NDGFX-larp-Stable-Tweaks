@@ -10,7 +10,7 @@
 
 > Made by **NDGFX** · Unofficial community tool · Not affiliated with any game's publisher
 >
-> **Latest: v3.6** 👂 Sound Sight: footsteps, gunfire and explosions as lights around your screen, for deaf and hard of hearing gamers (Creator and Pro)
+> **Latest: v4.0 Winter Update** ❄️ snow in the launcher, 8 new mods, steering wheels, an in-game overlay, chat and team goals
 
 ---
 
@@ -24,7 +24,7 @@
 ## What it does
 
 - 🚀 **Your game library:** the games on your PC in one place, with covers, details and one PLAY button.
-- 🎮 **The NDGFX port:** install, update and play it from inside the launcher.
+- 🎮 **The NDGFX port:** install, update and play it from inside the launcher. Free for members of our Discord: sign in with Discord once.
 - 🎛️ **Tuning:** reads your graphics card, memory, processor and screen, then picks settings that fit. **Undo** puts everything back.
 - 🧩 **Mods:** one-click mods, downloaded from their own authors when you ask for them.
 - 🚗 **Driver HQ:** your graphics driver next to the newest one from NVIDIA, AMD or Intel.
@@ -32,6 +32,10 @@
 - 🛋️ **SHOWTIME:** play from the couch with only a controller.
 - 👂 **Sound Sight:** see where sounds come from (Creator and Pro).
 - 📸 **Moments:** share your best screenshots with the community.
+- 📊 **Overlay:** FPS, temperatures and memory on top of your game (Ctrl+F2).
+- 🎁 **LootDrop, DropRun and Deal Hunter:** free games, Twitch drops and price drops in one place.
+- 🧹 **Space Saver and Ping Lab:** see what fills your PC and how good your connection is.
+- 🏆 **Team, levels and chat:** weekly goals for everybody, ranks, and a chat joined to our Discord.
 - 🌍 **12 languages:** English, العربية, 简体中文, Español, हिन्दी, Português (Brasil), Русский, Français, Deutsch, 日本語, Türkçe and 한국어.
 
 The launcher is free. Creator and Pro add extras: see the plans on **[ndgfx.com](https://ndgfx.com)**. Games, ports and mods stay free.
@@ -55,6 +59,8 @@ If it doesn't match, don't run it. Download it again.
 
 - **Usage count and "online now":** once a day, and every few minutes while it is open, the launcher tells our counter it is running, so everyone can see how many people are online. It sends a random number made on your PC, the launcher version and your graphics brand (NVIDIA, AMD or Intel). It sends no name, email, files or game list.
 - **Moments:** sent only when you click *Share a moment*: the picture you pick, your nickname and caption.
+- **Discord sign-in:** only needed for Team and the NDGFX port. Our servers keep your Discord number for that.
+- **Chat:** your player name and what you write also show in #chat in our Discord.
 - **Nexus Mods:** only with your own key, and only when you click.
 
 ## Community
