@@ -2,6 +2,20 @@
 
 🌐 See the newest version on **[ndgfx.com](https://ndgfx.com)**
 
+## NDGFX Stable Tweaks 4.1: Giant Ape (2026-12-31)
+
+**Giant Ape, a new mod only for the NDGFX port**
+- Become a giant ape, taller than the towers, and smash the city
+- Your own army of apes fills the streets, and the police, helicopters and jets come for you
+- Ctrl+K starts it, Ctrl+L puts everything back
+- One click on the Mods page installs it, one click removes it
+- The apes are built on your PC from your own game, which is only read. This takes a few minutes, a 48 MB download (OpenRAGE, the open-source program that reads the game) and about 6 GB of free space on the Windows drive while it works
+- Single-player only. Back up your saves first
+
+**Fixed**
+- The PLAYER CARD button on Home was covered by a cut-off picture
+- The small box at the bottom right showed the wrong percentage while a mod was installing
+
 ## NDGFX Stable Tweaks 4.0: Winter Update (2026-12-30)
 
 **Winter theme**

@@ -10,7 +10,7 @@
 
 > Made by **NDGFX** · Unofficial community tool · Not affiliated with any game's publisher
 >
-> **Latest: v4.0 Winter Update** ❄️ snow in the launcher, 8 new mods, steering wheels, an in-game overlay, chat and team goals
+> **Latest: v4.1** become a giant ape in the NDGFX port, a new mod with your own army of apes
 
 ---
 
