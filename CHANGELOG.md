@@ -2,6 +2,13 @@
 
 🌐 See the newest version on **[ndgfx.com](https://ndgfx.com)**
 
+## NDGFX Stable Tweaks 4.2.1 (2026-12-31)
+
+**Fixed**
+- NDGFX could freeze while closing when the FPS counter of the overlay had been used in a game. The update window then stayed on "Installing...", and the update did not go in
+- An update now also works when the old NDGFX is frozen
+- NDGFX now starts again after an update on PCs where it runs as administrator too
+
 ## NDGFX Stable Tweaks 4.2: Edit studio (2026-12-31)
 
 **Edit studio, in CREATE**

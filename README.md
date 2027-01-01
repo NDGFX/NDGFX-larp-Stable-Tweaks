@@ -10,7 +10,7 @@
 
 > Made by **NDGFX** · Unofficial community tool · Not affiliated with any game's publisher
 >
-> **Latest: v4.2** the edit studio turns your recordings into edits, and there are new mods
+> **Latest: v4.2.1** the edit studio turns your recordings into edits, and there are new mods
 
 ---
 
