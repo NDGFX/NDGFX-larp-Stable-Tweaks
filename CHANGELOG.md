@@ -2,6 +2,28 @@
 
 🌐 See the newest version on **[ndgfx.com](https://ndgfx.com)**
 
+## NDGFX Stable Tweaks 4.2: Edit studio (2026-12-31)
+
+**Edit studio, in CREATE**
+- Pick your recordings and a style, and NDGFX makes the edit: cuts on the beat, words, sound and colour. Your recordings are never changed or uploaded
+- 30 styles, 16 of them aura edits, and ten colour looks. Change a cut, a speed or a colour afterwards
+- Every draft is free, in every style
+- A title, a caption and tags for your post, written from what is in the video
+- Free: three styles, videos up to 30 seconds. Creator and Pro: all styles, up to 60 seconds. Finished videos use credits
+- The old Clipper is still there: it is called Quick clips now
+
+**New mods**
+- One click: TDB Bike Life, AFKGODS Brutal, Fireworks (by kiki & zdix) and NV2 Sounds (by Nv2Days, a beta)
+- Dead City, Vorsteiner Huracán EVO and Fit Lab: INSTALL opens the author's page inside NDGFX, you press Download there, and NDGFX puts the mod in
+- VISE shows its version and gets its updates here now, like the other mods
+
+**Coming soon**
+- Custom Name Chain: your own name on a diamond chain that Jason wears. You can look at it on the Mods page, you cannot order yet
+
+**Fixed**
+- A rare crash while NDGFX looked for people in a video
+- Long words in the side menu are no longer squeezed by the update tag
+
 ## NDGFX Stable Tweaks 4.1: Giant Ape (2026-12-31)
 
 **Giant Ape, a new mod only for the NDGFX port**

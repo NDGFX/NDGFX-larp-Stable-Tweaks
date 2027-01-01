@@ -10,7 +10,7 @@
 
 > Made by **NDGFX** · Unofficial community tool · Not affiliated with any game's publisher
 >
-> **Latest: v4.1** become a giant ape in the NDGFX port, a new mod with your own army of apes
+> **Latest: v4.2** the edit studio turns your recordings into edits, and there are new mods
 
 ---
 
@@ -31,6 +31,7 @@
 - 🩺 **Crash Doctor:** reads what went wrong, explains it in plain words and fixes what it can. Your files are backed up first.
 - 🛋️ **SHOWTIME:** play from the couch with only a controller.
 - 👂 **Sound Sight:** see where sounds come from (Creator and Pro).
+- 🎬 **Edit studio:** pick your recordings and a style, and get an edit cut to the beat. Drafts are free.
 - 📸 **Moments:** share your best screenshots with the community.
 - 📊 **Overlay:** FPS, temperatures and memory on top of your game (Ctrl+F2).
 - 🎁 **LootDrop, DropRun and Deal Hunter:** free games, Twitch drops and price drops in one place.
